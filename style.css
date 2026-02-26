@@ -1,0 +1,159 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+
+
+
+.container {
+    background: #fff;
+    width: 85%;
+    max-width: 1050px;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+h2 {
+    margin: 10px 0 20px;
+}
+
+
+
+.app {
+    background: #e3f2fd;
+    width: 100%;
+    padding: 22px;
+    border-radius: 12px;
+    display: flex;
+    gap: 28px;
+    justify-content: space-between;
+}
+
+
+.input-container {
+    background: #fff;
+    width: 42%;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.output-container {
+    background: #dff0d8;
+    width: 58%;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+h3 {
+    margin: 6px 0 14px;
+}
+
+.group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+
+
+label {
+    margin-bottom: 6px;
+}
+
+
+input {
+    width: 92%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+
+btn {
+    width: 100%;
+}
+
+
+
+.button-group {
+    margin-top: 6px;
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    width: 96%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #007bff;
+    color: #fff;
+    cursor: pointer;
+}
+
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+
+th,
+td {
+    border: 1px solid #cfcfcf;
+    padding: 8px;
+    text-align: center;
+}
+
+
+
+th {
+    background: #f2f2f2;
+}
+
+
+
+.avg-row {
+    width: 100%;
+    margin-top: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+
+
+.avg-row input {
+    width: 120px;
+}
